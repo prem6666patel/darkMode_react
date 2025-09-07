@@ -1,0 +1,16 @@
+/* Light mode (default) */
+body {
+  background: white;
+  color: black;
+
+}
+
+.navbar, .home, .footer {
+  padding: 20px;
+}
+
+/* Dark mode applied when body has "dark" */
+body.dark {
+  background: #121212;
+  color: white;
+}
